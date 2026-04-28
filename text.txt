@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shree Pach Motorcycle Club</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background: #111;
+}
+
+.hero {
+    height: 100vh;
+    background: url('logo.jpg') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.section {
+    padding: 40px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.form-box {
+    background: #1c1c1c;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #e63946;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff4d5a;
+}
+
+.fee {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+    color: #ffd166;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>Shree Pach Motorcycle Club<br>Ride Free • Kathmandu, Nepal</h1>
+</div>
+
+<div class="section">
+    <h2>Join the Brotherhood</h2>
+
+    <div class="form-box">
+        <form name="shreepach" method="POST" data-netlify="true">
+            
+            <!-- required for Netlify -->
+            <input type="hidden" name="form-name" value="shreepach">
+
+            <label>Full Name</label>
+            <input type="text" name="name" required>
+
+            <label>Age</label>
+            <input type="number" name="age" required>
+
+            <label>Phone Number</label>
+            <input type="tel" name="phone" required>
+
+            <label>Do you own a Royal Enfield?</label>
+            <select name="royal_enfield" required>
+                <option value="">Select</option>
+                <option>Yes</option>
+                <option>No</option>
+            </select>
+
+            <label>Are you available during ride times?</label>
+            <select name="availability" required>
+                <option value="">Select</option>
+                <option>Yes, always</option>
+                <option>Sometimes</option>
+                <option>No</option>
+            </select>
+
+            <label>Why do you want to join?</label>
+            <input type="text" name="reason">
+
+            <button type="submit">Submit Application</button>
+        </form>
+
+        <div class="fee">
+            Entry Fee: NPR 1500<br>
+            (Includes Official Club Jacket)
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
